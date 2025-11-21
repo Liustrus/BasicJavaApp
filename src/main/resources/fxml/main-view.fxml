@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.predictionapp.client.controller.MainController">
+
+    <top>
+        <Label text="Prediction App - Logged in" BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <TabPane fx:id="tabPane">
+            <tabs>
+                <Tab text="Grade prediction">
+                    <content>
+                        <VBox spacing="5" padding="10">
+                            <TextField fx:id="attendanceField" promptText="Attendance"/>
+                            <TextField fx:id="assignmentsField" promptText="Assignments"/>
+                            <TextField fx:id="midtermField" promptText="Midterm"/>
+                            <TextField fx:id="finalExamField" promptText="Final exam"/>
+                            <Button text="Predict" onAction="#onPredict"/>
+                            <Label fx:id="predictionLabel"/>
+                        </VBox>
+                    </content>
+                </Tab>
+                <Tab text="Chatbot">
+                    <content>
+                        <VBox spacing="5" padding="10">
+                            <TextArea fx:id="chatArea" editable="false" prefRowCount="10"/>
+                            <TextField fx:id="questionField" promptText="Your question"/>
+                            <Button text="Send" onAction="#onAsk"/>
+                        </VBox>
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </center>
+</BorderPane>

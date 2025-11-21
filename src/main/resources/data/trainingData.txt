@@ -1,0 +1,2 @@
+basics Kas yra Java?
+basics Kur veda Java?
